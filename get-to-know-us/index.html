@@ -234,6 +234,8 @@ src="https://www.facebook.com/tr?id=1076509948117469&ev=PageView&noscript=1"></n
   var y=false;
   function yukle(){
     if(y)return; y=true;
+    /* 25 Aralik 2026: bot izi olcume girmez (bot-olcum-disi.py) */
+    if(/^(1280x1200|1600x1600|1600x1200|1366x1366)$/.test(screen.width+'x'+screen.height)||navigator.userAgent.indexOf('iPhone OS 13_2_3')>-1)return;
     if(window.google_tag_manager&&window.google_tag_manager['GTM-N3X876G8'])return;
     window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
     var s=document.createElement('script'); s.async=true;
